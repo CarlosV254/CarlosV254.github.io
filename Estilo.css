@@ -1,0 +1,115 @@
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#dff3ea;
+    color:#333;
+}
+
+.layout{
+    display:grid;
+    grid-template-columns:320px 1fr;
+    max-width:1100px;
+    margin:40px auto;
+    background:#fff;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 0 20px rgba(0,0,0,.15);
+}
+
+/* ========= COLUMNA IZQUIERDA ========= */
+
+.left{
+    background:#0b6f50;
+    color:#fff;
+    padding:40px 30px;
+}
+
+.photo{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.photo img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid #fff;
+}
+
+.left h2{
+    border-bottom:2px solid #fff;
+    padding-bottom:6px;
+    margin-top:28px;
+}
+
+.left p{
+    color:#eefdf5;
+    line-height:1.5;
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+}
+
+.skills span{
+    background:#fff;
+    color:#0b6f50;
+    padding:7px 14px;
+    border-radius:20px;
+    font-size:13px;
+}
+
+/* ========= COLUMNA DERECHA ========= */
+
+.right{
+    padding:40px 45px;
+}
+
+.right h1{
+    margin:0;
+    color:#0b6f50;
+    font-size:36px;
+}
+
+.subtitle{
+    margin:5px 0 25px;
+    font-size:18px;
+}
+
+.section{
+    margin-top:28px;
+}
+
+.section h2{
+    color:#0b6f50;
+    margin-bottom:12px;
+}
+
+.item{
+    margin-bottom:18px;
+}
+
+.item p{
+    line-height:1.2;
+    text-align:justify;
+}
+
+/* ========= EDUCACION Y PROYECTOS ========= */
+
+.bottom-section{
+    display:flex;
+    gap:45px;
+    align-items:flex-start;
+    margin-top:30px;
+}
+
+.education{
+    flex:1;
+}
+
+.projects{
+    flex:1;
+}
